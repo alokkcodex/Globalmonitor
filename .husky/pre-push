@@ -9,7 +9,7 @@ export npm_config_cache="${npm_config_cache:-/tmp/worldmonitor-npm-cache}"
 
 # Ensure dependencies are installed (worktrees start with no node_modules)
 if [ ! -d node_modules ]; then
-  echo "node_modules missing, running npm ci..."
+  echo "node_modules missing, running npm ci...."
   npm ci --cache "$npm_config_cache" || exit 1
 fi
 
