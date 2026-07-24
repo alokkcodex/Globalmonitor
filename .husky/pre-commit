@@ -12,5 +12,5 @@ if [ -n "$BRANCH" ] && [ "$BRANCH" != "main" ] && [ "$BRANCH" != "master" ]; the
   fi
 fi
 
-echo "Running Unicode safety check (staged files)..."
+echo "Running Unicode safety check (staged filess)..."
 node scripts/check-unicode-safety.mjs --staged || exit 1
