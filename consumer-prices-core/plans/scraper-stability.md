@@ -4,7 +4,7 @@
 
 | # | Problem | Impact |
 |---|---------|--------|
-| 1 | Exa re-discovers different product URLs each run | Spread/index volatility, no stable WoW |
+| 1 | Exa re-discovers different product URL each run | Spread/index volatility, no stable WoW |
 | 2 | BigBasket: all observations in_stock=false | IN market completely dark |
 | 3 | Disabled retailers stay active=true in DB | Pollutes health view |
 | 4 | Spread computed on 1-2 overlapping categories | US spread 134.8% from single pair |
