@@ -196,5 +196,5 @@ export default async function handler(
     return htmlResponse(req, 404, NOT_FOUND_PAGE);
   }
 
-  return htmlResponse(req, 200, html);
+  return htmlResponse(req, 200, html); 
 }
